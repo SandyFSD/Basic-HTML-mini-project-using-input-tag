@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register Form</title>
+    <link rel="icon" href="./img/train-svgrepo-com.svg">
+</head>
+<body style="border: 4px solid black;margin: 25px 400px 50px 400px;">
+    <center>
+        <form >
+            <div style="background-color: lightblue;"> 
+                <h1><input type="image" id="img" src="./img/two-presentation-cards-svgrepo-com.svg" width="38" height="28" >Train Ticket Registeration Form</h1>
+                <marquee behavior="smooth" direction="right"><img src="./img/train-wagon-svgrepo-com.svg" width="30" height="30"><img src="./img/train-wagon-svgrepo-com.svg" width="30" height="30"><img src="./img/train-wagon-svgrepo-com.svg" width="30" height="30"><img src="./img/train-wagon-svgrepo-com.svg" width="30" height="30"><img src="./img/train-wagon-svgrepo-com.svg" width="30" height="30"><img src="./img/train-svgrepo-com (1).svg" width="30" height="30"></marquee>
+            </div>
+            <table >
+                <tr>
+                    <td><label for="name">Enter your name</label></td>
+                    <td><input type="text" id="name" placeholder="Enter your name"><br></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Enter your email</label></td>
+                    <td><input type="email" id="email" placeholder="Enter your email"><br></td>
+                </tr>
+                <tr>
+                    <td><label for="pass">Enter your password</label></td>
+                    <td><input type="password" id="pass" placeholder="Enter your password" minlength="8" maxlength="16"></td>
+                </tr>
+                <tr>
+                    <td><label for="number">Enter your age</label></td>
+                    <td><input type="number" id="number" placeholder="Enter your age" min="18"></td>
+                </tr>
+                <tr>
+                    <td><label for="dob">Date of birth</label></td>
+                    <td><input type="date" id="dob" placeholder="Date of birth"></td>
+                </tr>
+                <tr>
+                    <td><label for="ph">Enter your number</label></td>
+                    <td><input type="tel" id="ph" placeholder="Enter your number"></td>
+                </tr>
+                <tr>
+                    <td><label for="gender">Enter your gender</label></td>
+                    <td>
+                        <input type="radio" id="gender" name="gender" value="Male">Male
+                        <input type="radio" id="gender" name="gender" value="Female">Female
+                        <input type="radio" id="gender" name="gender" value="Other">Others
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="class">Select your class</label></td>
+                    <td>
+                        <select name="class" id="class">
+                            <option value="">Select your class</option>
+                            <option value="">1st</option>
+                            <option value="">2nd</option>
+                            <option value="">3rd</option>
+                            <option value="">General</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="file">Add your id proff</label></td>
+                    <td><input type="file" id="file" placeholder="Add your id proff"></td>
+                </tr>
+                <tr>
+                    <td><label for="ticket">Number of ticket</label></td>
+                    <td><input type="range" id="ticket" min="1" max="10" step="1" oninput="val.value=this.value"><output id="val">2</output></td>
+                </tr>
+                <tr>
+                    <td><label for="time">Enter timing</label></td>
+                    <td><input type="time" id="time"></td>
+                </tr>
+                <tr>
+                    <td><label for="week">Enter week</label></td>
+                    <td><input type="week" name="week" id="week"></td>
+                </tr>
+                <tr>
+                    <td><label for="month">Enter month</label></td>
+                    <td><input type="month" name="month" id="month"></td>
+                </tr>
+                <tr>
+                    <td><label for="search">Train available</label></td>
+                    <td><input type="search" id="search"></td>
+                </tr>
+                <tr>
+                    <td><label for="url"></label>Website url</td>
+                    <td><input type="url" name="url" id="url"></td>
+                </tr>
+                <tr>
+                    <td><label for="bsc">Bedsheet color</label></td>
+                    <td><input type="color" name="color" id="bsc"></td>
+                </tr>
+                <tr>
+                    <td><label for="pay">Payment</label></td>
+                    <td><input type="button" id="pay" value="Payment" width="50" height="50"></td>
+                </tr>
+                <tr>
+                    <td><input type="checkbox">Above details are correct</td>
+                </tr>
+                <tr>
+                    <td align="center"><input type="submit"></td>
+                    <td align="center"><input type="reset"></td>
+                    <td><input type="hidden"></td>
+                </tr>
+            </table>
+        </form>
+    </center>
+</body>
+</html>
